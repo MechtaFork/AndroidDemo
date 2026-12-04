@@ -28,7 +28,7 @@ The interface is in Russian.
 - Apps: Phone (call screen with a timer and call log), Messages, Contacts, Mail, Internet (built-in pages), Gallery (camera shots and pictures from files), Camera, Calculator, Clock (world clock, alarms, timer, stopwatch), Calendar, Notes, Music (synthesised melodies), Weather, Settings and My Files (IndexedDB).
 - Settings, wallpaper, notes, alarms, events, chats, photos, the call log and read mail are saved; apps in the background are paused.
 - **Games:** the ten games of the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection
-  open in a window: Cube World, Blockcity, Operation: Perimeter, Horizon Drift, Dino Run, Jump Jump,
+  open in a window: Cube World, Blockcity, Operation: Perimeter, Dino Run, Jump Jump,
   Hot Jungle, Space Gun, Falling Blocks and Sudoku. Each is its own repository: on GitHub Pages the
   window loads `../../<repository>/` of the same site (for example
   [AlexMine](https://alexalesha.github.io/AlexMine/)). Locally, clone the game repositories next to
