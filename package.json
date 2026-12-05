@@ -3,12 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "\"Wave\": an Android phone in the spirit of One UI 7 in the browser - shade, recents, files, games (fan-made, not affiliated with Samsung or Google)",
-  "author": "ALEXalesha",
+  "author": "MechtaFork",
   "license": "MIT",
-  "homepage": "https://alexalesha.github.io/AndroidDemo/",
+  "homepage": "https://mechtafork.github.io/AndroidDemo/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ALEXalesha/AndroidDemo.git"
+    "url": "git+https://github.com/MechtaFork/AndroidDemo.git"
   },
   "scripts": {
     "test": "playwright test",

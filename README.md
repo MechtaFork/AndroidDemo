@@ -4,9 +4,9 @@
 
 **The "Wave" phone («Волна») is an Android phone in the spirit of One UI 7 that runs entirely in the browser: lock screen, home screen, notification shade with quick settings, recent apps and working apps. No server, no internet, no images or fonts from the original system.**
 
-[**▶ Open online →**](https://alexalesha.github.io/AndroidDemo/) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
+[**▶ Open online →**](https://mechtafork.github.io/AndroidDemo/) &nbsp;·&nbsp; [Русская версия этого файла](README.ru.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://alexalesha.github.io/AndroidDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML) [![Website](https://img.shields.io/badge/Website-open-0A84FF?logo=googlechrome&logoColor=white)](https://mechtafork.github.io/AndroidDemo/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and decisions - Alexey.
 
@@ -27,11 +27,11 @@ The interface is in Russian.
 - Notification shade with quick settings and brightness, pop-up notifications that open their app, recent apps (swipe up and hold, or long press on the bar) with "Close all".
 - Apps: Phone (call screen with a timer and call log), Messages, Contacts, Mail, Internet (built-in pages), Gallery (camera shots and pictures from files), Camera, Calculator, Clock (world clock, alarms, timer, stopwatch), Calendar, Notes, Music (synthesised melodies), Weather, Settings and My Files (IndexedDB).
 - Settings, wallpaper, notes, alarms, events, chats, photos, the call log and read mail are saved; apps in the background are paused.
-- **Games:** the ten games of the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection
+- **Games:** the ten games of the [Hub](https://github.com/MechtaFork/MechtaFork.github.io) collection
   open in a window: Cube World, Blockcity, Operation: Perimeter, Dino Run, Jump Jump,
   Hot Jungle, Space Gun, Falling Blocks and Sudoku. Each is its own repository: on GitHub Pages the
   window loads `../../<repository>/` of the same site (for example
-  [AlexMine](https://alexalesha.github.io/AlexMine/)). Locally, clone the game repositories next to
+  [AlexMine](https://mechtafork.github.io/AlexMine/)). Locally, clone the game repositories next to
   this one. A game in a minimised or inactive window is paused (the protocol is in
   `_os-shared/README.md`).
 
@@ -59,7 +59,7 @@ they are skipped. Mouse capture in the tests is always a stub. The pictures abov
 
 ## History
 
-The phone was made in the [Hub](https://github.com/ALEXalesha/ALEXalesha.github.io) collection (folders `web/oneui7` and `web/_os-shared`), where it also opens from the Hub. This repository carries it with its commit history, starting after the first raw import (it still had other companies' brand names); the start page, the games table for the separately published games and the tests were added for this publication.
+The phone was made in the [Hub](https://github.com/MechtaFork/MechtaFork.github.io) collection (folders `web/oneui7` and `web/_os-shared`), where it also opens from the Hub. This repository carries it with its commit history, starting after the first raw import (it still had other companies' brand names); the start page, the games table for the separately published games and the tests were added for this publication.
 
 ## Licence
 
